@@ -1,11 +1,11 @@
 # UAE Startup Solutions — researched problems, working engines
 
-Ten UAE/GCC companies researched; for each, the *real* problem was diagnosed
-from primary evidence (their own review pages, policy documents, and
-regulator rules — never assumed), then solved with a small, explainable,
+Eleven UAE/GCC companies researched; for each, the *real* problem was
+diagnosed from primary evidence (their own review pages, policy documents,
+and regulator rules — never assumed), then solved with a small, explainable,
 zero-dependency Python engine.
 
-Five solutions grew into full standalone repositories; five live here as
+Five solutions grew into full standalone repositories; six live here as
 compact working prototypes. All follow the same house pattern:
 
 - **Explainable by construction** — every decision carries its reasons; the
@@ -36,6 +36,7 @@ compact working prototypes. All follow the same house pattern:
 | [bayzat-claims-agent](bayzat-claims-agent/) | Bayzat (Dubai, HR + insurance) | "Not even a proper follow up with the insurance" — claims vanish into silence | Grounded status answers, computed SLAs, auto-chase on insurer breach |
 | [sarwa-withdrawal-clarity](sarwa-withdrawal-clarity/) | Sarwa (Abu Dhabi, robo-advisor) | Withdrawal safeguards discovered as silent failures; wires arriving short | Pre-submission safeguard check, net-amount preview, dated ETA on every state |
 | [mal-shariah-guard](mal-shariah-guard/) | Mal (Abu Dhabi, AI-native Islamic bank) | An AI bank where one hallucinated Shariah ruling ends the trust story | AAOIFI numeric screening with computed purification + registry-grounded Q&A that routes open questions to the board |
+| [flow48-clear-decline](flow48-clear-decline/) | Flow48 (Dubai, SME revenue-based financing) | 24-48h decisioning at Series-A scale produces fast, unexplained declines — fixable ones churn forever | Named-reason eligibility rules, three-way verdict with the cheapest lever quantified (incl. counter-offers), and a computed re-activation date that turns the decline pile into a pipeline |
 
 ## Run any prototype
 
