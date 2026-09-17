@@ -5,8 +5,9 @@ diagnosed from primary evidence (their own review pages, policy documents,
 and regulator rules — never assumed), then solved with a small, explainable,
 zero-dependency Python engine.
 
-Five solutions grew into full standalone repositories; six live here as
-compact working prototypes. All follow the same house pattern:
+Five solutions grew into full standalone repositories; seven live here as
+compact working prototypes, alongside [fifteen venture concepts](venture-concepts/)
+examined from first principles. All follow the same house pattern:
 
 - **Explainable by construction** — every decision carries its reasons; the
   rules are published UAE regulations or the company's own policy, cited.
@@ -37,6 +38,25 @@ compact working prototypes. All follow the same house pattern:
 | [sarwa-withdrawal-clarity](sarwa-withdrawal-clarity/) | Sarwa (Abu Dhabi, robo-advisor) | Withdrawal safeguards discovered as silent failures; wires arriving short | Pre-submission safeguard check, net-amount preview, dated ETA on every state |
 | [mal-shariah-guard](mal-shariah-guard/) | Mal (Abu Dhabi, AI-native Islamic bank) | An AI bank where one hallucinated Shariah ruling ends the trust story | AAOIFI numeric screening with computed purification + registry-grounded Q&A that routes open questions to the board |
 | [flow48-clear-decline](flow48-clear-decline/) | Flow48 (Dubai, SME revenue-based financing) | 24-48h decisioning at Series-A scale produces fast, unexplained declines — fixable ones churn forever | Named-reason eligibility rules, three-way verdict with the cheapest lever quantified (incl. counter-offers), and a computed re-activation date that turns the decline pile into a pipeline |
+| [tawazun-care-triage](tawazun-care-triage/) | *venture concept — no named company* | UAE adult diabetes prevalence is 20.7% (IDF); basic plans from ~AED 320/yr leave ~AED 30-60/member/yr for chronic care, against a model clinically proven to need 11+ contacts per 90 days | Deterministic triage that spends a hard coaching budget on the highest-value members, escalates clinically *outside* that budget, and reports every member it could not fund |
+
+## Venture concepts
+
+Fifteen UAE operational problems examined from first principles — a different
+artifact from the engines above, which each solve a researched problem at a
+*named company*. These are **unvalidated arguments**, each carried far enough
+to find the thing that would kill it, and each ending in a first test that
+costs about a week and a spreadsheet rather than a funding round.
+
+**→ [venture-concepts/](venture-concepts/)** — index, and two patterns that
+recurred independently across unrelated sectors.
+
+One of the fifteen has real desk research behind it:
+[Tawazun](venture-concepts/15-tawazun.md), whose
+[market analysis](research/tawazun-market-analysis.md) killed the original
+thesis — a funded incumbent with published clinical outcomes already occupies
+it — and produced a narrower, better-positioned one. The engine above is what
+survived.
 
 ## Run any prototype
 
